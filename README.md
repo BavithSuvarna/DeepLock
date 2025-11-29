@@ -32,10 +32,10 @@ With its clean design and cutting-edge deep learning models, **DeepLock** delive
   - **Video**: ResNet18 with frame sampling
   - **Audio**: CRNN (Convolutional Recurrent Neural Network) with attention
   - **Signature**: ResNet18 (finetuned for signature verification)
-- **Hosting**:
+<!--- **Hosting**:
   - Frontend – Vercel
   - Backend – Render / AWS / any Python-compatible host
-
+-->
 ---
 
 <!-- 
